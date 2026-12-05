@@ -65,7 +65,7 @@
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-18%20hrs%2010%20mins-blue?style=flat-square)
+![Code Time](http://img.shields.io/badge/Code%20Time-18%20hrs%2050%20mins-blue?style=flat-square)
 
 📊 **This Week I Spent My Time On** 
 
@@ -91,7 +91,7 @@ WSL                      13 hrs 19 mins      ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿�
 ```
 
 
- Last Updated on 04/12/2026 UTC
+ Last Updated on 05/12/2026 UTC
 <!--END_SECTION:waka-->
 
 <div align="center">
