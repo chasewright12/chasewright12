@@ -28,10 +28,10 @@
  
 <div align="center">
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=chasewright12&repo=chaseboyemu)](https://github.com/chasewright12/chaseboyemu)
+[![chaseboyemu](https://helio-github-stats.vercel.app/api/pin?username=chasewright12&repo=chaseboyemu&theme=default&hide_border=true&border_radius=4.5&card_width=466)](https://github.com/chasewright12)
 </a>
 
-[ ![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=chasewright12&repo=sermoni)](https://github.com/chasewright12/sermoni)
+[![sermoni](https://helio-github-stats.vercel.app/api/pin?username=chasewright12&repo=sermoni&theme=default&hide_border=true&border_radius=4.5&card_width=466)](https://github.com/chasewright12)
 </a>
 
 </div>
