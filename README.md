@@ -28,10 +28,10 @@
  
 <div align="center">
 
-[![chaseboyemu](https://helio-github-stats.vercel.app/api/pin?username=chasewright12&repo=chaseboyemu&theme=default&hide_border=true&border_radius=4.5&card_width=466)](https://github.com/chasewright12)
+[![chaseboyemu](https://helio-github-stats.vercel.app/api/pin?username=chasewright12&repo=chaseboyemu&theme=default&hide_border=true&border_radius=4.5&card_width=466)](https://github.com/chasewright12/chaseboyemu)
 </a>
 
-[![sermoni](https://helio-github-stats.vercel.app/api/pin?username=chasewright12&repo=sermoni&theme=default&hide_border=true&border_radius=4.5&card_width=466)](https://github.com/chasewright12)
+[![sermoni](https://helio-github-stats.vercel.app/api/pin?username=chasewright12&repo=sermoni&theme=default&hide_border=true&border_radius=4.5&card_width=466)](https://github.com/chasewright12/sermoni)
 </a>
 
 </div>
